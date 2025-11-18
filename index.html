@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>狗狗年齡計算機</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="card header-card">
+      <div class="header-flex">
+        <h1>狗狗年齡計算機</h1>
+        <button id="themeToggle" class="theme-btn">切換主題</button>
+      </div>
+      <p class="subtitle">選擇出生日期並按下「開始計算」即可看到狗狗年齡與換算成人類年齡</p>
+    </header>
+
+    <section class="card form-card">
+      <label for="birthdate">狗狗出生日期</label>
+      <input id="birthdate" type="date" />
+
+      <label for="size">狗狗體型</label>
+      <select id="size">
+        <option value="small">小型犬（≤9 kg）</option>
+        <option value="medium">中型犬（9.5–22.7 kg）</option>
+        <option value="large">大型犬（23–40 kg）</option>
+        <option value="giant">巨型犬（>40 kg）</option>
+      </select>
+
+      <button id="calcBtn" class="btn">開始計算</button>
+    </section>
+
+    <section class="card result-card" id="resultCard" aria-live="polite">
+      <p id="dogAgeText" class="result-line">狗狗現在大約是 —</p>
+      <p id="humanAgeText" class="result-line">換算成人類年齡大約是 —</p>
+      <p id="note" class="note">（計算方式採用常見換算法：第一年 15、第二年 9、之後依體型增加）</p>
+    </section>
+
+    <footer class="card footer-card">
+      <small>參考文獻：<a href="https://pettownsendvet.com/blog/dog-years/" target="_blank" rel="noopener">Pet Townsend Veterinary — Dog Years</a></small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
